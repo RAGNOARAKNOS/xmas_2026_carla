@@ -1,0 +1,245 @@
+{
+    "id": "ec085f2d66d4f4c55dc76cd2684e0105",
+    "nodes": [
+        {
+            "id": "0",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "type": "start",
+            "data": {},
+            "sourcePosition": "right",
+            "deletable": false,
+            "measured": {
+                "width": 128,
+                "height": 40
+            },
+            "zIndex": 1
+        },
+        {
+            "id": "f33cf042375d491d966cd69c4d347713",
+            "position": {
+                "x": 0,
+                "y": -180
+            },
+            "type": "comment",
+            "data": {
+                "text": "Start by dragging from the Start node output to create your first Dialogue node. Then click that node to start editing."
+            },
+            "style": {
+                "width": 300,
+                "height": 140
+            },
+            "selectable": false,
+            "measured": {
+                "width": 300,
+                "height": 140
+            },
+            "zIndex": -1
+        },
+        {
+            "id": "d92506032d4f48a58f9e01c4ab194746",
+            "type": "dialogue",
+            "position": {
+                "x": 218,
+                "y": 0
+            },
+            "data": {
+                "title": "Page 1 - The Card",
+                "text": "Merry Christmas, Carla! A little card has appeared under the tree, tied with a red velvet ribbon and a tag with your name on it.",
+                "options": [
+                    {
+                        "id": "a9f00cce8ffd4772888cf9aad374aa52",
+                        "text": "Untie the ribbon"
+                    }
+                ],
+                "image": ""
+            },
+            "style": {
+                "width": 256,
+                "height": 262
+            },
+            "zIndex": 1,
+            "height": 262,
+            "measured": {
+                "width": 256,
+                "height": 262
+            }
+        },
+        {
+            "id": "9c5f32397780429b94cf42f7cbd89741",
+            "type": "dialogue",
+            "position": {
+                "x": 709.1458701850183,
+                "y": -10.191916028348096
+            },
+            "data": {
+                "title": "Page 2 - The Village",
+                "text": "The card falls open and snow begins to drift softly across the page. Two paths wind away into a frosty little village. Which way shall we go?",
+                "options": [
+                    {
+                        "id": "a816435de95e4dbd8213f7f55d7a242f",
+                        "text": "Follow the twinkling fairy lights"
+                    },
+                    {
+                        "id": "32cda083cae54deeb673e38f905b9617",
+                        "text": "Follow the smell of mulled wine"
+                    }
+                ],
+                "image": ""
+            },
+            "style": {
+                "width": 256,
+                "height": 347
+            },
+            "zIndex": 1,
+            "height": 347,
+            "measured": {
+                "width": 256,
+                "height": 347
+            }
+        },
+        {
+            "id": "19c1d86869f449ad999bb63c56cd6be8",
+            "type": "dialogue",
+            "position": {
+                "x": 328.2010606496633,
+                "y": 432.0277842053662
+            },
+            "data": {
+                "title": "Page 3 - The Cottage",
+                "text": "Both paths lead to the same cosy cottage, a fire crackling inside. Waiting by the hearth is a note: \"Every adventure is better with you. Merry Christmas, my love.\" The End... for now.",
+                "options": [],
+                "image": ""
+            },
+            "style": {
+                "width": 256,
+                "height": 249
+            },
+            "zIndex": 1,
+            "height": 249,
+            "measured": {
+                "width": 256,
+                "height": 249
+            }
+        },
+        {
+            "id": "6f3e892aecfd43f3bea6afba45776476",
+            "type": "runFlow",
+            "position": {
+                "x": 1126.3992973667546,
+                "y": 254.3226709901537
+            },
+            "data": {
+                "flowId": "286257665c084231a94f349243c0c9bc",
+                "flowName": "Page Three"
+            },
+            "zIndex": 1,
+            "measured": {
+                "width": 179,
+                "height": 40
+            }
+        },
+        {
+            "id": "98af0ee480b140c1ba3577dcf6becf2d",
+            "type": "runFlow",
+            "position": {
+                "x": 1119.8017578128904,
+                "y": 431.43936713816845
+            },
+            "data": {
+                "flowId": "286257665c084231a94f349243c0c9bc",
+                "flowName": "Page Three"
+            },
+            "zIndex": 1,
+            "measured": {
+                "width": 179,
+                "height": 40
+            }
+        },
+        {
+            "id": "2ee63178d9ec428baed496771494071e",
+            "type": "entryFlow",
+            "position": {
+                "x": 0,
+                "y": 400
+            },
+            "data": {
+                "flowId": "286257665c084231a94f349243c0c9bc",
+                "flowName": "Page Three"
+            },
+            "zIndex": 1,
+            "measured": {
+                "width": 179,
+                "height": 40
+            }
+        },
+        {
+            "id": "69d982b1845b4f1dbbf696c5b6b608cf",
+            "type": "end",
+            "position": {
+                "x": 748.9325571288508,
+                "y": 427.4523864617424
+            },
+            "data": {},
+            "zIndex": 1,
+            "measured": {
+                "width": 128,
+                "height": 40
+            }
+        }
+    ],
+    "edges": [
+        {
+            "id": "39057746862b4d01989f4303861818f9",
+            "source": "0",
+            "sourceHandle": "source-0-",
+            "target": "d92506032d4f48a58f9e01c4ab194746",
+            "targetHandle": "target-d92506032d4f48a58f9e01c4ab194746-"
+        },
+        {
+            "id": "dea8f8c884114b83bfcb981584488cd6",
+            "source": "d92506032d4f48a58f9e01c4ab194746",
+            "sourceHandle": "source-d92506032d4f48a58f9e01c4ab194746-a9f00cce8ffd4772888cf9aad374aa52",
+            "target": "9c5f32397780429b94cf42f7cbd89741",
+            "targetHandle": "target-9c5f32397780429b94cf42f7cbd89741-"
+        },
+        {
+            "id": "3bc97ce412144a6da171dadef80c6a86",
+            "source": "9c5f32397780429b94cf42f7cbd89741",
+            "sourceHandle": "source-9c5f32397780429b94cf42f7cbd89741-a816435de95e4dbd8213f7f55d7a242f",
+            "target": "6f3e892aecfd43f3bea6afba45776476",
+            "targetHandle": "target-6f3e892aecfd43f3bea6afba45776476-",
+            "selected": false
+        },
+        {
+            "id": "eb5cade46fe346e88d98c6cc67e7b2ee",
+            "source": "9c5f32397780429b94cf42f7cbd89741",
+            "sourceHandle": "source-9c5f32397780429b94cf42f7cbd89741-32cda083cae54deeb673e38f905b9617",
+            "target": "98af0ee480b140c1ba3577dcf6becf2d",
+            "targetHandle": "target-98af0ee480b140c1ba3577dcf6becf2d-"
+        },
+        {
+            "id": "82ffc0d8b2ec4c9e99920ca0152ff4e2",
+            "source": "2ee63178d9ec428baed496771494071e",
+            "sourceHandle": "source-2ee63178d9ec428baed496771494071e-",
+            "target": "19c1d86869f449ad999bb63c56cd6be8",
+            "targetHandle": "target-19c1d86869f449ad999bb63c56cd6be8-"
+        },
+        {
+            "source": "19c1d86869f449ad999bb63c56cd6be8",
+            "sourceHandle": "source-19c1d86869f449ad999bb63c56cd6be8-",
+            "target": "69d982b1845b4f1dbbf696c5b6b608cf",
+            "targetHandle": "target-69d982b1845b4f1dbbf696c5b6b608cf-",
+            "id": "xy-edge__19c1d86869f449ad999bb63c56cd6be8source-19c1d86869f449ad999bb63c56cd6be8--69d982b1845b4f1dbbf696c5b6b608cftarget-69d982b1845b4f1dbbf696c5b6b608cf-"
+        }
+    ],
+    "variables": [],
+    "flows": [
+        {
+            "id": "286257665c084231a94f349243c0c9bc",
+            "name": "Page Three"
+        }
+    ]
+}

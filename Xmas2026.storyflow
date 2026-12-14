@@ -1,0 +1,13 @@
+{
+    "id": "557d2433-dca4-4659-8a1b-f5924d1fcc42",
+    "projectName": "Xmas2026",
+    "description": "Carla's interactive card gift",
+    "startupScript": "scripts/Script_Menu.sfe",
+    "storyflowVersion": "2.0.0",
+    "projectBackground": "",
+    "dialogueRollback": {
+        "version": 1,
+        "enabled": false,
+        "historyLimit": 100
+    }
+}
