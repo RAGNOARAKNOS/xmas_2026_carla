@@ -94,5 +94,6 @@ Deadline: 25 December 2026
    - [ ] Finishing touches such as transitions and cartoony effects
 7. **Test and deliver**
    - [ ] Play every path and fix what's wrong (Claude)
-   - [ ] Export a build Carla can play on Christmas Day
+   - [x] Export a build Carla can play on Christmas Day (2026-12-22): Windows desktop build in build/desktop/Xmas2026 (run Xmas2026.exe; starts fullscreen, F11 toggles a window, clicking past the closing message closes it) and a web build in build/web (open index.html). Both use the app icon project-icon.png, cut from the title card.
+   - [ ] Try both builds before Christmas Day (me)
 

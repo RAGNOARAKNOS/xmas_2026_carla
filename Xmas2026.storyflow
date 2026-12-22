@@ -27,5 +27,13 @@
             "name": "SFX",
             "defaultVolume": 90
         }
-    ]
+    ],
+    "projectIcon": "project-icon.png",
+    "desktopExport": {
+        "fullscreen": true,
+        "width": 1280,
+        "height": 720,
+        "resizable": true,
+        "allowFullscreenToggle": true
+    }
 }
