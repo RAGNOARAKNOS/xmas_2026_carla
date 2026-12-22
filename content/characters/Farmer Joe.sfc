@@ -1,0 +1,22 @@
+{
+    "id": "da_b24d77412689429f82bb1fc80c0bff6d",
+    "name": "Farmer Joe",
+    "parent": null,
+    "variables": [
+        {
+            "id": "cf_name",
+            "name": "Name",
+            "type": "string",
+            "value": "Farmer Joe"
+        },
+        {
+            "id": "cf_image",
+            "name": "Image",
+            "type": "image",
+            "value": "Images/Farmer_joe.png"
+        }
+    ],
+    "overrides": {},
+    "previewVariableId": "cf_image",
+    "layout": {}
+}

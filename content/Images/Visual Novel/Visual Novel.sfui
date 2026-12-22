@@ -1,0 +1,749 @@
+{
+    "version": 28,
+    "root": {
+        "id": "root",
+        "type": "canvas",
+        "slot": {},
+        "props": {},
+        "style": {},
+        "children": [
+            {
+                "id": "2c020fa6-363c-43ea-96c0-f284276fb65f",
+                "type": "image",
+                "name": "Background",
+                "slot": {
+                    "anchorMin": {
+                        "x": 0,
+                        "y": 0
+                    },
+                    "anchorMax": {
+                        "x": 1,
+                        "y": 1
+                    },
+                    "offsets": {
+                        "left": 0,
+                        "top": 0,
+                        "right": 0,
+                        "bottom": 0
+                    },
+                    "alignment": {
+                        "x": 0,
+                        "y": 0
+                    }
+                },
+                "style": {
+                    "fit": "cover",
+                    "objectPosition": "center"
+                },
+                "props": {
+                    "dialogueRole": "background"
+                },
+                "binding": {
+                    "kind": "data",
+                    "source": "scene.background"
+                }
+            },
+            {
+                "id": "3407a4f2-2110-41f0-93cd-f3c543be1912",
+                "type": "image",
+                "slot": {
+                    "anchorMin": {
+                        "x": 0.5,
+                        "y": 1
+                    },
+                    "anchorMax": {
+                        "x": 0.5,
+                        "y": 1
+                    },
+                    "offsets": {
+                        "left": 0,
+                        "top": -150,
+                        "right": 700,
+                        "bottom": 700
+                    },
+                    "alignment": {
+                        "x": 0.5,
+                        "y": 1
+                    }
+                },
+                "props": {
+                    "source": "",
+                    "dialogueRole": "characterImage"
+                },
+                "style": {
+                    "cornerRadius": 0,
+                    "backgroundColor": "#00000000",
+                    "fit": "contain",
+                    "objectPosition": "bottom"
+                },
+                "binding": {
+                    "kind": "data",
+                    "source": "character.image"
+                },
+                "name": "Portrait"
+            },
+            {
+                "id": "09dbb1cb-26f0-409d-8a06-16a11e09522c",
+                "type": "overlay",
+                "slot": {
+                    "anchorMin": {
+                        "x": 0,
+                        "y": 0
+                    },
+                    "anchorMax": {
+                        "x": 1,
+                        "y": 1
+                    },
+                    "offsets": {
+                        "left": 0,
+                        "top": 0,
+                        "right": 0,
+                        "bottom": 0
+                    },
+                    "alignment": {
+                        "x": 0,
+                        "y": 0
+                    }
+                },
+                "props": {},
+                "style": {},
+                "children": [
+                    {
+                        "id": "3d88206e-4bc1-4f72-a765-a9c7dbddbcf1",
+                        "type": "vbox",
+                        "slot": {
+                            "halign": "fill",
+                            "valign": "bottom"
+                        },
+                        "props": {
+                            "gap": 0,
+                            "justify": "flex-start",
+                            "align": "stretch"
+                        },
+                        "style": {},
+                        "children": [
+                            {
+                                "id": "f2a19d62-f9f4-4a71-b1ed-a3108c822a3e",
+                                "type": "overlay",
+                                "slot": {
+                                    "fill": 0,
+                                    "alignSelf": "stretch",
+                                    "padding": [
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ]
+                                },
+                                "props": {},
+                                "style": {},
+                                "children": [
+                                    {
+                                        "id": "77e3ac9e-5367-4673-a6a4-3b1242c5880c",
+                                        "type": "sizeBox",
+                                        "slot": {
+                                            "halign": "fill",
+                                            "valign": "bottom",
+                                            "paddingSides": [
+                                                22,
+                                                32,
+                                                24,
+                                                32
+                                            ]
+                                        },
+                                        "props": {},
+                                        "style": {},
+                                        "children": [
+                                            {
+                                                "id": "8447f394-770b-4b64-8a16-10bdbb90754a",
+                                                "type": "overlay",
+                                                "slot": {
+                                                    "halign": "fill",
+                                                    "valign": "fill"
+                                                },
+                                                "props": {
+                                                    "clipContent": true
+                                                },
+                                                "style": {
+                                                    "backgroundColor": "#0e3b2cf0",
+                                                    "paddingSides": [
+                                                        28,
+                                                        48,
+                                                        28,
+                                                        48
+                                                    ],
+                                                    "borderColor": "#f2c14e",
+                                                    "borderWidth": 4,
+                                                    "cornerRadius": 22
+                                                },
+                                                "children": [
+                                                    {
+                                                        "id": "5537c102-f5fd-479a-a0c8-b6deffec045c",
+                                                        "type": "sizeBox",
+                                                        "name": "MinHeight",
+                                                        "slot": {
+                                                            "halign": "left",
+                                                            "valign": "top"
+                                                        },
+                                                        "props": {
+                                                            "heightOverride": 244
+                                                        },
+                                                        "style": {},
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "id": "51cf670b-d93b-49c5-b747-c581f8c58d4c",
+                                                        "type": "vbox",
+                                                        "name": "Body",
+                                                        "slot": {
+                                                            "halign": "fill",
+                                                            "valign": "top"
+                                                        },
+                                                        "props": {
+                                                            "gap": 0,
+                                                            "justify": "flex-start",
+                                                            "align": "stretch"
+                                                        },
+                                                        "style": {},
+                                                        "children": [
+                                                            {
+                                                                "id": "09fbfe08-d494-4c6b-8e65-932bb86c0fb8",
+                                                                "type": "box",
+                                                                "slot": {
+                                                                    "fill": 0,
+                                                                    "alignSelf": "stretch",
+                                                                    "padding": [
+                                                                        0,
+                                                                        56,
+                                                                        0,
+                                                                        0
+                                                                    ]
+                                                                },
+                                                                "props": {
+                                                                    "clipContent": true
+                                                                },
+                                                                "style": {},
+                                                                "name": "LineArea",
+                                                                "children": [
+                                                                    {
+                                                                        "id": "cc02ffc7-8783-4bcb-950d-def5858cff9a",
+                                                                        "type": "text",
+                                                                        "slot": {
+                                                                            "halign": "fill",
+                                                                            "valign": "fill"
+                                                                        },
+                                                                        "props": {
+                                                                            "text": "",
+                                                                            "typewriterEnabled": true
+                                                                        },
+                                                                        "style": {
+                                                                            "color": "#fff8ec",
+                                                                            "fontSize": 29.33,
+                                                                            "fontFamily": "Images/Visual Novel/Fonts/Rubik-Regular.ttf",
+                                                                            "textAlign": "left"
+                                                                        },
+                                                                        "name": "Line",
+                                                                        "binding": {
+                                                                            "kind": "data",
+                                                                            "source": "dialogue.text"
+                                                                        }
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": "318b20b6-2084-4348-afd6-855b0a68ae2c",
+                                                                "type": "sizeBox",
+                                                                "slot": {
+                                                                    "fill": 0,
+                                                                    "alignSelf": "start",
+                                                                    "padding": [
+                                                                        14,
+                                                                        0,
+                                                                        0,
+                                                                        0
+                                                                    ]
+                                                                },
+                                                                "props": {
+                                                                    "widthOverride": 900
+                                                                },
+                                                                "style": {},
+                                                                "children": [
+                                                                    {
+                                                                        "id": "7afea66b-d467-4952-aa00-c4ff94031a88",
+                                                                        "type": "options",
+                                                                        "slot": {
+                                                                            "halign": "fill",
+                                                                            "valign": "fill"
+                                                                        },
+                                                                        "props": {
+                                                                            "showOptions": "afterText",
+                                                                            "fadeIn": true,
+                                                                            "fadeInDuration": 180,
+                                                                            "previewCount": 2,
+                                                                            "gap": 4,
+                                                                            "arrangement": "vertical",
+                                                                            "columns": 2
+                                                                        },
+                                                                        "style": {
+                                                                            "normal": {
+                                                                                "color": "#fff8ec",
+                                                                                "backgroundColor": "#ffffff1a",
+                                                                                "borderColor": "#00000000",
+                                                                                "fontSize": 24,
+                                                                                "fontFamily": "Images/Visual Novel/Fonts/Rubik-Regular.ttf"
+                                                                            },
+                                                                            "states": {
+                                                                                "hover": {
+                                                                                    "color": "#0e3b2c",
+                                                                                    "backgroundColor": "#f2c14e",
+                                                                                    "borderColor": "#00000000"
+                                                                                },
+                                                                                "pressed": {
+                                                                                    "color": "#0e3b2c",
+                                                                                    "backgroundColor": "#d9a637",
+                                                                                    "borderColor": "#00000000"
+                                                                                },
+                                                                                "disabled": {
+                                                                                    "color": "#f2f4f866",
+                                                                                    "backgroundColor": "#ffffff08",
+                                                                                    "borderColor": "#00000000"
+                                                                                }
+                                                                            },
+                                                                            "cornerRadius": 12,
+                                                                            "borderWidth": 0,
+                                                                            "paddingSides": [
+                                                                                6,
+                                                                                16,
+                                                                                6,
+                                                                                16
+                                                                            ],
+                                                                            "textAlign": "left"
+                                                                        },
+                                                                        "name": "Options"
+                                                                    }
+                                                                ],
+                                                                "name": "OptionsBox"
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "id": "7c5dd005-ded5-4d0b-a194-4fffbc6436fe",
+                                                        "type": "button",
+                                                        "slot": {
+                                                            "halign": "right",
+                                                            "valign": "top"
+                                                        },
+                                                        "props": {
+                                                            "label": "",
+                                                            "visibility": "hidden"
+                                                        },
+                                                        "style": {
+                                                            "normal": {
+                                                                "color": "#eaeaea",
+                                                                "backgroundColor": "#00000000",
+                                                                "borderColor": "#00000000",
+                                                                "fontSize": 16
+                                                            },
+                                                            "states": {
+                                                                "hover": {
+                                                                    "color": "#ffffff",
+                                                                    "backgroundColor": "#ffffff1a",
+                                                                    "borderColor": "#00000000"
+                                                                },
+                                                                "disabled": {
+                                                                    "color": "#6e6e6e",
+                                                                    "backgroundColor": "#00000000",
+                                                                    "borderColor": "#00000000"
+                                                                }
+                                                            },
+                                                            "cornerRadius": 4,
+                                                            "borderWidth": 0,
+                                                            "padding": 0
+                                                        },
+                                                        "name": "Back",
+                                                        "children": [
+                                                            {
+                                                                "id": "e9d5ce6f-273e-43a9-8a3f-d0eca15ec7c5",
+                                                                "type": "image",
+                                                                "slot": {
+                                                                    "halign": "center",
+                                                                    "valign": "center"
+                                                                },
+                                                                "props": {
+                                                                    "source": "Images/Visual Novel/Images/back.png"
+                                                                },
+                                                                "style": {
+                                                                    "fit": "contain",
+                                                                    "opacity": 1,
+                                                                    "cornerRadius": 0,
+                                                                    "width": 32,
+                                                                    "height": 32
+                                                                },
+                                                                "name": "BackIcon"
+                                                            }
+                                                        ],
+                                                        "exposedAsVariable": true
+                                                    },
+                                                    {
+                                                        "id": "31bd6385-cf2b-4f26-915a-c4f8f1b9ac38",
+                                                        "type": "image",
+                                                        "slot": {
+                                                            "halign": "right",
+                                                            "valign": "bottom"
+                                                        },
+                                                        "props": {
+                                                            "source": "Images/Visual Novel/Images/continue.png"
+                                                        },
+                                                        "style": {
+                                                            "fit": "contain",
+                                                            "opacity": 1,
+                                                            "cornerRadius": 0,
+                                                            "width": 32,
+                                                            "height": 32
+                                                        },
+                                                        "name": "Continue",
+                                                        "binding": {
+                                                            "kind": "action",
+                                                            "action": "advance"
+                                                        }
+                                                    }
+                                                ],
+                                                "name": "TextBox"
+                                            }
+                                        ],
+                                        "name": "TextBoxSize"
+                                    },
+                                    {
+                                        "id": "4f7896d5-ff91-4cd3-9670-085a4b6c4cd9",
+                                        "type": "hbox",
+                                        "slot": {
+                                            "halign": "left",
+                                            "valign": "top",
+                                            "paddingSides": [
+                                                0,
+                                                0,
+                                                0,
+                                                76
+                                            ]
+                                        },
+                                        "props": {
+                                            "gap": 0,
+                                            "justify": "flex-start",
+                                            "align": "center"
+                                        },
+                                        "style": {},
+                                        "children": [
+                                            {
+                                                "id": "1a4067b9-142a-4ec9-ae71-e8fd7f9617a4",
+                                                "type": "hbox",
+                                                "slot": {
+                                                    "fill": 0,
+                                                    "alignSelf": "center",
+                                                    "padding": [
+                                                        0,
+                                                        0,
+                                                        0,
+                                                        0
+                                                    ]
+                                                },
+                                                "props": {
+                                                    "gap": 0,
+                                                    "justify": "center",
+                                                    "align": "center",
+                                                    "dialogueRole": "characterRow"
+                                                },
+                                                "style": {
+                                                    "backgroundColor": "#c8102e",
+                                                    "paddingSides": [
+                                                        6,
+                                                        18,
+                                                        6,
+                                                        18
+                                                    ],
+                                                    "borderColor": "#f2c14e",
+                                                    "borderWidth": 3,
+                                                    "cornerRadius": 14
+                                                },
+                                                "children": [
+                                                    {
+                                                        "id": "0e30032d-74dd-49dc-932d-9a83487cc7a4",
+                                                        "type": "text",
+                                                        "slot": {
+                                                            "fill": 0,
+                                                            "alignSelf": "center",
+                                                            "padding": [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                0
+                                                            ]
+                                                        },
+                                                        "props": {
+                                                            "text": ""
+                                                        },
+                                                        "style": {
+                                                            "color": "#ffffff",
+                                                            "fontSize": 26.67,
+                                                            "fontFamily": "Images/Visual Novel/Fonts/Rubik-Bold.ttf",
+                                                            "lineHeight": 1.2,
+                                                            "textAlign": "left"
+                                                        },
+                                                        "name": "SpeakerName",
+                                                        "binding": {
+                                                            "kind": "data",
+                                                            "source": "character.name"
+                                                        }
+                                                    }
+                                                ],
+                                                "name": "Speaker"
+                                            }
+                                        ],
+                                        "name": "SpeakerHolder"
+                                    }
+                                ],
+                                "name": "Dock"
+                            }
+                        ],
+                        "name": "Column"
+                    }
+                ],
+                "name": "Frame"
+            }
+        ]
+    },
+    "graph": {
+        "nodes": [
+            {
+                "id": "d57935b5d1dc4e2896dc9e14e4a8d399",
+                "type": "sfuiOnConstruct",
+                "position": {
+                    "x": 0,
+                    "y": 0
+                },
+                "data": {}
+            },
+            {
+                "id": "181af2444cc84996a53e10df9decc53c",
+                "type": "sfuiPlayAnimation",
+                "position": {
+                    "x": 320,
+                    "y": 0
+                },
+                "data": {
+                    "animationId": "c065851e-5fb8-47bf-8230-140b4e9119f4",
+                    "startAtTime": 0,
+                    "numLoops": 1,
+                    "playMode": "forward",
+                    "speed": 1
+                }
+            },
+            {
+                "id": "e3aaaed87ec1440d8ba621ab2a4b1fe9",
+                "type": "sfuiOnClick",
+                "position": {
+                    "x": 0,
+                    "y": 240
+                },
+                "data": {
+                    "widgetId": "7c5dd005-ded5-4d0b-a194-4fffbc6436fe",
+                    "widgetName": "Back",
+                    "event": "onClick"
+                }
+            },
+            {
+                "id": "437035d951bb427bbfefa16ffea1bd37",
+                "type": "sfuiPreviousDialogue",
+                "position": {
+                    "x": 320,
+                    "y": 240
+                },
+                "data": {}
+            },
+            {
+                "id": "259cb29abc984f8bad9d7ec1c05f85ff",
+                "type": "sfuiOnRollbackAvailabilityChanged",
+                "position": {
+                    "x": 0,
+                    "y": 440
+                },
+                "data": {}
+            },
+            {
+                "id": "3ee0a49ff401460fbc38da7af9fe0986",
+                "type": "branch",
+                "position": {
+                    "x": 320,
+                    "y": 440
+                },
+                "data": {}
+            },
+            {
+                "id": "69e51a623ccc48d9aef5856d4c229a44",
+                "type": "sfuiGetElement",
+                "position": {
+                    "x": 320,
+                    "y": 640
+                },
+                "data": {
+                    "widgetId": "7c5dd005-ded5-4d0b-a194-4fffbc6436fe",
+                    "widgetName": "Back"
+                }
+            },
+            {
+                "id": "a474067630e448a3949f426cead7c6c3",
+                "type": "sfuiSetVisibility",
+                "position": {
+                    "x": 640,
+                    "y": 400
+                },
+                "data": {
+                    "value": "visible"
+                }
+            },
+            {
+                "id": "2f194b8896574dd39a88fb252c517e84",
+                "type": "sfuiSetVisibility",
+                "position": {
+                    "x": 640,
+                    "y": 600
+                },
+                "data": {
+                    "value": "hidden"
+                }
+            }
+        ],
+        "edges": [
+            {
+                "id": "76c88a445c6e48b4b34a525fe5fd9d66",
+                "source": "d57935b5d1dc4e2896dc9e14e4a8d399",
+                "sourceHandle": "source-d57935b5d1dc4e2896dc9e14e4a8d399-0",
+                "target": "181af2444cc84996a53e10df9decc53c",
+                "targetHandle": "target-181af2444cc84996a53e10df9decc53c-0"
+            },
+            {
+                "id": "42e3dd8ebb3448d98345a6fbe6ce0738",
+                "source": "e3aaaed87ec1440d8ba621ab2a4b1fe9",
+                "sourceHandle": "source-e3aaaed87ec1440d8ba621ab2a4b1fe9-0",
+                "target": "437035d951bb427bbfefa16ffea1bd37",
+                "targetHandle": "target-437035d951bb427bbfefa16ffea1bd37-0"
+            },
+            {
+                "id": "3381d12e04014f01a1f0d72659d1457c",
+                "source": "259cb29abc984f8bad9d7ec1c05f85ff",
+                "sourceHandle": "source-259cb29abc984f8bad9d7ec1c05f85ff-0",
+                "target": "3ee0a49ff401460fbc38da7af9fe0986",
+                "targetHandle": "target-3ee0a49ff401460fbc38da7af9fe0986-0"
+            },
+            {
+                "id": "3f5ac39792ab4c4b90cc8e3ed4f82ed0",
+                "source": "259cb29abc984f8bad9d7ec1c05f85ff",
+                "sourceHandle": "source-259cb29abc984f8bad9d7ec1c05f85ff-boolean-",
+                "target": "3ee0a49ff401460fbc38da7af9fe0986",
+                "targetHandle": "target-3ee0a49ff401460fbc38da7af9fe0986-boolean-condition"
+            },
+            {
+                "id": "cb22bb7001d24f6aac73ad139a0f4c8d",
+                "source": "3ee0a49ff401460fbc38da7af9fe0986",
+                "sourceHandle": "source-3ee0a49ff401460fbc38da7af9fe0986-true",
+                "target": "a474067630e448a3949f426cead7c6c3",
+                "targetHandle": "target-a474067630e448a3949f426cead7c6c3-0"
+            },
+            {
+                "id": "824e13f5054f42748f2d38e26ad27229",
+                "source": "3ee0a49ff401460fbc38da7af9fe0986",
+                "sourceHandle": "source-3ee0a49ff401460fbc38da7af9fe0986-false",
+                "target": "2f194b8896574dd39a88fb252c517e84",
+                "targetHandle": "target-2f194b8896574dd39a88fb252c517e84-0"
+            },
+            {
+                "id": "a98c8759e98742e2a1fd2ed8c832fd34",
+                "source": "69e51a623ccc48d9aef5856d4c229a44",
+                "sourceHandle": "source-69e51a623ccc48d9aef5856d4c229a44-element-",
+                "target": "a474067630e448a3949f426cead7c6c3",
+                "targetHandle": "target-a474067630e448a3949f426cead7c6c3-element-"
+            },
+            {
+                "id": "2268ad38dae94226a2e0cca8779140ae",
+                "source": "69e51a623ccc48d9aef5856d4c229a44",
+                "sourceHandle": "source-69e51a623ccc48d9aef5856d4c229a44-element-",
+                "target": "2f194b8896574dd39a88fb252c517e84",
+                "targetHandle": "target-2f194b8896574dd39a88fb252c517e84-element-"
+            }
+        ]
+    },
+    "variables": [],
+    "animations": [
+        {
+            "id": "c065851e-5fb8-47bf-8230-140b4e9119f4",
+            "name": "Fade In",
+            "duration": 0.44,
+            "tracks": [
+                {
+                    "elementId": "2c020fa6-363c-43ea-96c0-f284276fb65f",
+                    "property": "Opacity",
+                    "keyframes": [
+                        {
+                            "time": 0,
+                            "value": 0,
+                            "easing": "linear"
+                        },
+                        {
+                            "time": 0.22,
+                            "value": 0,
+                            "easing": "linear"
+                        },
+                        {
+                            "time": 0.44,
+                            "value": 1,
+                            "easing": "linear"
+                        }
+                    ]
+                },
+                {
+                    "elementId": "3407a4f2-2110-41f0-93cd-f3c543be1912",
+                    "property": "Opacity",
+                    "keyframes": [
+                        {
+                            "time": 0,
+                            "value": 0,
+                            "easing": "linear"
+                        },
+                        {
+                            "time": 0.22,
+                            "value": 0,
+                            "easing": "linear"
+                        },
+                        {
+                            "time": 0.44,
+                            "value": 1,
+                            "easing": "linear"
+                        }
+                    ]
+                },
+                {
+                    "elementId": "09dbb1cb-26f0-409d-8a06-16a11e09522c",
+                    "property": "Opacity",
+                    "keyframes": [
+                        {
+                            "time": 0,
+                            "value": 0,
+                            "easing": "linear"
+                        },
+                        {
+                            "time": 0.22,
+                            "value": 0,
+                            "easing": "linear"
+                        },
+                        {
+                            "time": 0.44,
+                            "value": 1,
+                            "easing": "linear"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "flows": [],
+    "localizationId": "fcb1db06-2829-44da-8477-b4aa77abe3d0"
+}

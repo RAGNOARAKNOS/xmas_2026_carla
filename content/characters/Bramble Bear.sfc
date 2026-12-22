@@ -1,0 +1,22 @@
+{
+    "id": "da_d7a6581a141d46c389fcd518228b0102",
+    "name": "Bramble Bear",
+    "parent": null,
+    "variables": [
+        {
+            "id": "cf_name",
+            "name": "Name",
+            "type": "string",
+            "value": "Bramble Bear"
+        },
+        {
+            "id": "cf_image",
+            "name": "Image",
+            "type": "image",
+            "value": "Images/bramble_cutout.png"
+        }
+    ],
+    "overrides": {},
+    "previewVariableId": "cf_image",
+    "layout": {}
+}

@@ -9,5 +9,23 @@
         "version": 1,
         "enabled": false,
         "historyLimit": 100
-    }
+    },
+    "startupUi": "Images/Visual Novel/Visual Novel.sfui",
+    "audioChannels": [
+        {
+            "id": "ch_voice",
+            "name": "Voice",
+            "defaultVolume": 100
+        },
+        {
+            "id": "ch_music",
+            "name": "Music",
+            "defaultVolume": 60
+        },
+        {
+            "id": "ch_sfx",
+            "name": "SFX",
+            "defaultVolume": 90
+        }
+    ]
 }

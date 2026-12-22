@@ -1,0 +1,22 @@
+{
+    "id": "da_c0d9a0c79aba442ca030bcd8473ceefe",
+    "name": "Christmas Mouse",
+    "parent": null,
+    "variables": [
+        {
+            "id": "cf_name",
+            "name": "Name",
+            "type": "string",
+            "value": "Christmas Mouse"
+        },
+        {
+            "id": "cf_image",
+            "name": "Image",
+            "type": "image",
+            "value": "Images/Xmas_mouse_cutout.png"
+        }
+    ],
+    "overrides": {},
+    "previewVariableId": "cf_image",
+    "layout": {}
+}
