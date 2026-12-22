@@ -96,4 +96,6 @@ Deadline: 25 December 2026
    - [ ] Play every path and fix what's wrong (Claude)
    - [x] Export a build Carla can play on Christmas Day (2026-12-22): Windows desktop build in build/desktop/Xmas2026 (run Xmas2026.exe; starts fullscreen, F11 toggles a window, clicking past the closing message closes it) and a web build in build/web (open index.html). Both use the app icon project-icon.png, cut from the title card.
    - [ ] Try both builds before Christmas Day (me)
+   - [x] Host the web build on the k8splay cluster at http://<pc>:666/xmas2026/ (2026-12-22): the image xmas2026:1 is built from this repo's Dockerfile and runs from k8splay's k8s/xmas2026/. To publish a new version: re-export the web build, run `docker build -t xmas2026:<next number> -f Dockerfile build/web`, set that tag in k8splay's k8s/xmas2026/deployment.yaml, then run `kubectl apply -k k8s` in k8splay.
+   - [ ] Add the `/xmas2026` custom location in Nginx Proxy Manager, forwarding to xmas2026.k8splay.svc.cluster.local port 80 (me)
 
